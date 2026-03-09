@@ -1,0 +1,5 @@
+E:\OneDrive\Dropbox\ALPR\Aplicativos\SACRP\SACRP\obj\Debug\SACRP.csprojAssemblyReference.cache
+E:\OneDrive\Dropbox\ALPR\Aplicativos\SACRP\SACRP\obj\Debug\SACRP.Form1.resources
+E:\OneDrive\Dropbox\ALPR\Aplicativos\SACRP\SACRP\obj\Debug\SACRP.Properties.Resources.resources
+E:\OneDrive\Dropbox\ALPR\Aplicativos\SACRP\SACRP\obj\Debug\SACRP.csproj.GenerateResource.cache
+E:\OneDrive\Dropbox\ALPR\Aplicativos\SACRP\SACRP\obj\Debug\SACRP.csproj.CoreCompileInputs.cache

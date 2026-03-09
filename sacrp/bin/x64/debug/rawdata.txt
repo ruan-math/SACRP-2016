@@ -1,0 +1,147 @@
+10:36:35 25/05/2018 
+10:36:58 25/05/2018 
+Veículo detectado às 10:36:35 25/05/2018 
+Placa processada em 16,11 ms
+Placa		Confiança	BR
+OZU4254		84,85%		Sim
+3OZU425		83,14%		Não
+3OZU254		80,38%		Não
+OZU42S4		76,74%		Não
+0ZU4254		75,58%		Não
+3OZU42S		75,03%		Não
+OZO4254		75%		Sim
+QZU4254		74,49%		Sim
+OZD4254		74,16%		Sim
+OZU4Z54		74,14%		Não
+OZ04254		73,96%		Não
+30ZU425		73,87%		Não
+OZQ4254		73,56%		Sim
+3OZO425		73,29%		Não
+3QZU425		72,78%		Não
+10:36:58 25/05/2018 
+Veículo detectado às 10:36:58 25/05/2018 
+Placa processada em 16,97 ms
+Placa		Confiança	BR
+OZD2679		89,57%		Sim
+0ZD2679		89,53%		Não
+OZO2679		86,57%		Sim
+0ZO2679		86,52%		Não
+DZD2679		86,45%		Sim
+OZD267S		86,45%		Não
+0ZD267S		86,41%		Não
+OZD2E79		85,61%		Não
+0ZD2E79		85,57%		Não
+QZD2679		85,32%		Sim
+OZD2S79		83,81%		Não
+0ZD2S79		83,77%		Não
+OZ02679		83,62%		Não
+0Z02679		83,58%		Não
+DZO2679		83,45%		Sim
+10:36:59 25/05/2018 
+Veículo detectado às 10:36:58 25/05/2018 
+Placa processada em 19,18 ms
+Placa		Confiança	BR
+OZO2679		90,27%		Sim
+OZD2679		87,91%		Sim
+QZO2679		86,79%		Sim
+OZ02679		85,23%		Não
+OZQ2679		84,56%		Sim
+0ZO2679		84,55%		Não
+QZD2679		84,43%		Sim
+OZO267S		83,99%		Não
+OZO2S79		82,32%		Não
+0ZD2679		82,19%		Não
+DZO2679		81,93%		Sim
+QZ02679		81,75%		Não
+OZD267S		81,63%		Não
+OZB2679		81,32%		Sim
+QZQ2679		81,08%		Sim
+10:37:12 25/05/2018 
+Veículo detectado às 10:36:59 25/05/2018 
+Placa processada em 23,35 ms
+Placa		Confiança	BR
+OZO2679		87,84%		Sim
+OZD2679		85,73%		Sim
+OZ02679		82,96%		Não
+OZQ2679		81,84%		Sim
+OZO267S		80,86%		Não
+OZO2S79		80,8%		Não
+OZO2B79		79,81%		Não
+0ZO2679		79,36%		Não
+OZD267S		78,74%		Não
+OZD2S79		78,69%		Não
+DZO2679		78,21%		Sim
+OZG2679		78,07%		Sim
+OZO2G79		78,02%		Não
+OZD2B79		77,7%		Não
+QZO2679		77,7%		Sim
+10:37:12 25/05/2018 
+Veículo detectado às 10:37:12 25/05/2018 
+Placa processada em 52,99 ms
+Placa		Confiança	BR
+OLA5439		88,84%		Sim
+0LA5439		85,69%		Não
+OLA543S		82,03%		Não
+QLA5439		81,65%		Sim
+DLA5439		81,4%		Sim
+OLAS439		81,32%		Não
+OLA543B		79,56%		Não
+0LA543S		78,88%		Não
+0LAS439		78,17%		Não
+0LA543B		76,41%		Não
+QLA543S		74,84%		Não
+DLA543S		74,59%		Não
+OLAS43S		74,51%		Não
+QLAS439		74,13%		Não
+DLAS439		73,88%		Não
+10:37:13 25/05/2018 
+Veículo detectado às 10:37:12 25/05/2018 
+Placa processada em 51,01 ms
+Placa		Confiança	BR
+OLA5439		87,14%		Sim
+OLA543S		80,65%		Não
+OLAS439		78,84%		Não
+0LA5439		78,53%		Não
+QLA5439		77,65%		Sim
+DLA5439		74,99%		Sim
+OLAS43S		72,36%		Não
+0LA543S		72,05%		Não
+QLA543S		71,17%		Não
+0LAS439		70,23%		Não
+QLAS439		69,36%		Não
+DLA543S		68,51%		Não
+DLAS439		66,7%		Não
+0LAS43S		63,75%		Não
+QLAS43S		62,87%		Não
+04:54:38 08/08/2018 
+04:57:30 08/08/2018 
+Veículo detectado às 04:54:38 08/08/2018 
+Placa processada em 29,12 ms
+Placa		Confiança	BR
+PJK2130		88,09%		Sim
+PJK213O		90,82%		Não
+PJK213D		84,85%		Não
+PJK213Q		84,27%		Não
+PJK21SO		79,89%		Não
+PJK2I3O		83,52%		Não
+PJK2I30		80,8%		Não
+PJK213G		79,52%		Não
+PJK2I3D		77,55%		Não
+PJK21S0		76,97%		Não
+PJK2I3Q		76,97%		Não
+PJKZ13O		75,14%		Não
+04:57:31 08/08/2018 
+Veículo detectado às 04:57:30 08/08/2018 
+Placa processada em 28,47 ms
+Placa		Confiança	BR
+PKY9990		77,69%		Sim
+PKY999O		86,16%		Não
+PKX999O		81,55%		Não
+PKX9S9O		81,09%		Não
+PKYS99O		79,85%		Não
+PKY9S9O		79%		Não
+PKY99SO		77,89%		Não
+EKX999O		76,11%		Não
+EKX9S9O		75,65%		Não
+PKY999Q		76,28%		Não
+PKY9B9O		75,45%		Não

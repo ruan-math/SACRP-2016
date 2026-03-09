@@ -1,0 +1,404 @@
+09:36:39 22/05/2018 
+09:36:39 22/05/2018 
+Veículo detectado às 09:36:39 22/05/2018 
+Placa processada em 32,07 ms
+Placa		Confiança	BR
+ERE25S2		86,96%		Não
+ERE2SS2		79,51%		Não
+ERE2562		79,35%		Sim
+ERE2552		76,97%		Sim
+ERE25B2		76,71%		Não
+ERE25E2		76,57%		Não
+ERE25SZ		73,91%		Não
+SRE25S2		73,13%		Não
+ERE2S62		71,91%		Não
+ERE2S52		69,52%		Não
+ERE2SB2		69,27%		Não
+ERE2SE2		69,13%		Não
+ERE2SSZ		66,46%		Não
+ERE256Z		66,31%		Não
+SRE2SS2		65,68%		Não
+09:37:19 22/05/2018 
+09:37:19 22/05/2018 
+Veículo detectado às 09:37:19 22/05/2018 
+Placa processada em 22,09 ms
+Placa		Confiança	BR
+NTO8152		85,11%		Sim
+NTD8152		81,99%		Sim
+NTQ8152		80,45%		Sim
+NT08152		80,39%		Não
+NTO81S2		79,56%		Não
+NTD81S2		76,44%		Não
+MTO8152		75,45%		Sim
+HTO8152		75,22%		Sim
+NTO8I52		75,06%		Não
+NTQ81S2		74,9%		Não
+NT081S2		74,84%		Não
+NTOB152		74,68%		Não
+NTOS152		73,95%		Não
+MTD8152		72,33%		Sim
+NTO815Z		72,29%		Não
+09:37:20 22/05/2018 
+Veículo detectado às 09:37:19 22/05/2018 
+Placa processada em 30,37 ms
+Placa		Confiança	BR
+NTQ8152		85,59%		Sim
+NTQ81S2		83,12%		Não
+NT08152		81,37%		Não
+NTQB152		80,41%		Não
+HTQ8152		79,77%		Sim
+NTQ6152		79,71%		Sim
+NT081S2		78,9%		Não
+NTO8152		78,88%		Sim
+NTQ8I52		78,05%		Não
+NTQB1S2		77,94%		Não
+HTQ81S2		77,3%		Não
+NTQ61S2		77,24%		Não
+NTQS152		76,85%		Não
+NTD8152		76,7%		Sim
+NTO81S2		76,41%		Não
+09:37:20 22/05/2018 
+Veículo detectado às 09:37:20 22/05/2018 
+Placa processada em 25,22 ms
+Placa		Confiança	BR
+NTQ8152		89,41%		Sim
+NTO8152		86,51%		Sim
+NT08152		83,93%		Não
+NTQ81S2		82,83%		Não
+NTQ8I52		82,52%		Não
+NTD8152		81,15%		Sim
+NTQB152		80,5%		Não
+NTO81S2		79,93%		Não
+NTO8I52		79,63%		Não
+NTQG152		78,07%		Não
+NTOB152		77,61%		Não
+NT081S2		77,35%		Não
+NT08I52		77,05%		Não
+NTQ8IS2		75,95%		Não
+NTOG152		75,18%		Não
+09:37:20 22/05/2018 
+Veículo detectado às 09:37:20 22/05/2018 
+Placa processada em 22,7 ms
+Placa		Confiança	BR
+NTQ8152		89,6%		Sim
+NTO8152		86,98%		Sim
+NTQ8I52		86,7%		Não
+NTO8I52		84,08%		Não
+NT08152		83,9%		Não
+NTQB152		82,61%		Não
+NTQ81S2		81,55%		Não
+NTQS152		81,23%		Não
+NTD8152		81,04%		Sim
+NT08I52		80,99%		Não
+NTOB152		79,99%		Não
+NTQBI52		79,71%		Não
+NTO81S2		78,93%		Não
+NTQ8IS2		78,65%		Não
+NTOS152		78,6%		Não
+09:37:21 22/05/2018 
+Veículo detectado às 09:37:20 22/05/2018 
+Placa processada em 39,74 ms
+Placa		Confiança	BR
+NTQ8152		90,25%		Sim
+NTQ9152		84,78%		Sim
+NTQ8I52		84,4%		Não
+NTQB152		83,96%		Não
+NTQS152		83,89%		Não
+NTQ81S2		82,97%		Não
+NTO8152		81,01%		Sim
+NT08152		80,79%		Não
+NTQ9I52		78,94%		Não
+NTQBI52		78,11%		Não
+NTQSI52		78,05%		Não
+NTQ91S2		77,5%		Não
+NTQ8IS2		77,13%		Não
+NTQ815Z		76,68%		Não
+NTQB1S2		76,68%		Não
+09:37:21 22/05/2018 
+Veículo detectado às 09:37:21 22/05/2018 
+Placa processada em 30,22 ms
+Placa		Confiança	BR
+NTQ8152		89,52%		Sim
+NTQB152		81,8%		Não
+NTQ81S2		81,58%		Não
+NTO8152		81,33%		Sim
+NT08152		80,78%		Não
+NTD8152		79,84%		Sim
+NTQS152		79,84%		Não
+NTQ815Z		77,45%		Não
+NTQB1S2		73,86%		Não
+NTOB152		73,61%		Não
+NTO81S2		73,39%		Não
+NT0B152		73,06%		Não
+NT081S2		72,84%		Não
+NTDB152		72,12%		Não
+NTD81S2		71,9%		Não
+09:37:21 22/05/2018 
+Veículo detectado às 09:37:21 22/05/2018 
+Placa processada em 51,93 ms
+Placa		Confiança	BR
+NTQ8152		89,95%		Sim
+NTQ8I52		85,91%		Não
+NTQ81S2		83,52%		Não
+NTO8152		82,13%		Sim
+NT08152		81,67%		Não
+NTQB152		81,61%		Não
+NTD8152		80,73%		Sim
+NTQ8IS2		79,48%		Não
+NTO8I52		78,08%		Não
+NT08I52		77,62%		Não
+NTQBI52		77,56%		Não
+NTD8I52		76,68%		Não
+NTO81S2		75,7%		Não
+NT081S2		75,24%		Não
+NTQB1S2		75,18%		Não
+09:37:22 22/05/2018 
+Veículo detectado às 09:37:21 22/05/2018 
+Placa processada em 30,47 ms
+Placa		Confiança	BR
+NTQ8152		86,41%		Sim
+NTQ8O52		85,4%		Não
+NTQ8052		83,93%		Sim
+NTQ8D52		83,79%		Não
+NTQ8Q52		83,61%		Não
+NTQ8B52		83,46%		Não
+NTQO152		79,68%		Não
+NTO8152		78,74%		Sim
+NTQB152		78,71%		Não
+NTQOO52		78,67%		Não
+NT08152		78,1%		Não
+NTO8O52		77,73%		Não
+NTQBO52		77,7%		Não
+NTQ81S2		77,69%		Não
+NTQO052		77,21%		Não
+09:38:14 22/05/2018 
+09:41:18 22/05/2018 
+09:41:18 22/05/2018 
+Veículo detectado às 09:41:18 22/05/2018 
+Placa processada em 17,84 ms
+Placa		Confiança	BR
+PJUS2SS		81,27%		Não
+PJUS25S		78,5%		Não
+PJUS2S5		77,46%		Não
+PJU92SS		76,93%		Não
+PJUS255		74,69%		Não
+PJOS2SS		74,64%		Não
+PJU925S		74,16%		Não
+PJDS2SS		73,64%		Não
+PJ0S2SS		73,47%		Não
+PJQS2SS		73,28%		Não
+PJU92S5		73,12%		Não
+PJJS2SS		73,11%		Não
+PJU52SS		72,71%		Não
+PJOS25S		71,88%		Não
+PJUB2SS		71,2%		Não
+09:41:19 22/05/2018 
+Veículo detectado às 09:41:18 22/05/2018 
+Placa processada em 16,45 ms
+Placa		Confiança	BR
+PJU925S		84,75%		Não
+PJU9255		82,61%		Sim
+PJUS25S		81,37%		Não
+PJUS255		79,23%		Não
+PJU92SS		77,14%		Não
+PJUB25S		76,89%		Não
+PJU92S5		75,01%		Não
+PJUB255		74,75%		Não
+PJO925S		74,65%		Não
+PJUS2SS		73,77%		Não
+PJ0925S		73,58%		Não
+PJD925S		72,97%		Não
+PJO9255		72,51%		Sim
+PJUS2S5		71,63%		Não
+PJ09255		71,44%		Não
+09:41:19 22/05/2018 
+Veículo detectado às 09:41:19 22/05/2018 
+Placa processada em 24,68 ms
+Placa		Confiança	BR
+PJU925S		87,08%		Não
+PJU92SS		85,08%		Não
+PJU9255		83,82%		Sim
+PJUS25S		83,49%		Não
+PJU92S5		81,82%		Não
+PJUS2SS		81,49%		Não
+PJUS255		80,23%		Não
+PJO925S		79,88%		Não
+PJJ925S		79,86%		Não
+PJ0925S		79,76%		Não
+PJD925S		78,76%		Não
+PJUS2S5		78,23%		Não
+PJU92BS		77,98%		Não
+PJUB25S		77,9%		Não
+PJO92SS		77,88%		Não
+09:41:19 22/05/2018 
+Veículo detectado às 09:41:19 22/05/2018 
+Placa processada em 15,2 ms
+Placa		Confiança	BR
+PJU9255		87,53%		Sim
+PJUS255		80,62%		Não
+PJU925S		80,13%		Não
+PJU92S5		79,58%		Não
+PJUB255		78,38%		Não
+PJO9255		78,12%		Sim
+PJU9Z55		77,71%		Não
+PJ09255		77,38%		Não
+PJD9255		76,53%		Sim
+PJQ9255		76,12%		Sim
+PJUS25S		73,22%		Não
+PJUS2S5		72,67%		Não
+PJU92SS		72,19%		Não
+PJOS255		71,21%		Não
+PJUB25S		70,99%		Não
+09:41:20 22/05/2018 
+Veículo detectado às 09:41:19 22/05/2018 
+Placa processada em 19,44 ms
+Placa		Confiança	BR
+PJU9255		86,46%		Sim
+PJU925S		80,04%		Não
+PJU92S5		78,95%		Não
+PJUS255		78,33%		Não
+PJUB255		76,58%		Não
+PJU9Z55		76,55%		Não
+PJO9255		76,02%		Sim
+PJ09255		75,9%		Não
+PJD9255		75,33%		Sim
+PJQ9255		72,74%		Sim
+PJU92SS		72,53%		Não
+PJUS25S		71,91%		Não
+PJUS2S5		70,82%		Não
+PJUB25S		70,16%		Não
+PJU9Z5S		70,12%		Não
+09:41:20 22/05/2018 
+Veículo detectado às 09:41:20 22/05/2018 
+Placa processada em 20,92 ms
+Placa		Confiança	BR
+PJU9255		87,6%		Sim
+PJUS255		81,36%		Não
+PJU92S5		80,37%		Não
+PJU925S		80,37%		Não
+PJUB255		79,43%		Não
+PJU9Z55		78,11%		Não
+PJO9255		77,31%		Sim
+PJ09255		75,39%		Não
+PJQ9255		74,79%		Sim
+PJUS2S5		74,13%		Não
+PJUS25S		74,13%		Não
+PJD9255		74,02%		Sim
+PJU92SS		73,14%		Não
+PJUB2S5		72,21%		Não
+PJUB25S		72,2%		Não
+09:41:20 22/05/2018 
+Veículo detectado às 09:41:20 22/05/2018 
+Placa processada em 16,84 ms
+Placa		Confiança	BR
+PJU9255		88,06%		Sim
+PJUS255		81,24%		Não
+PJU925S		80,19%		Não
+PJU92S5		79,82%		Não
+PJO9255		79,36%		Sim
+PJUB255		78,85%		Não
+PJ09255		78,56%		Não
+PJD9255		77,85%		Sim
+PJQ9255		75,19%		Sim
+PJU9Z55		74,71%		Não
+PJUS25S		73,37%		Não
+PJUS2S5		73%		Não
+PJOS255		72,54%		Não
+PJU92SS		71,94%		Não
+PJ0S255		71,74%		Não
+09:41:20 22/05/2018 
+Veículo detectado às 09:41:20 22/05/2018 
+Placa processada em 27,36 ms
+Placa		Confiança	BR
+PJU9255		88,53%		Sim
+PJU925S		81,37%		Não
+PJUS255		81,33%		Não
+PJU92S5		80,5%		Não
+PJO9255		78,13%		Sim
+PJ09255		77,57%		Não
+PJUB255		77,2%		Não
+PJU9Z55		76,83%		Não
+PJD9255		76,06%		Sim
+PJQ9255		74,65%		Sim
+PJUS25S		74,18%		Não
+PJU92SS		73,34%		Não
+PJUS2S5		73,3%		Não
+PJO925S		70,97%		Não
+PJOS255		70,93%		Não
+09:41:21 22/05/2018 
+Veículo detectado às 09:41:21 22/05/2018 
+Placa processada em 28,45 ms
+Placa		Confiança	BR
+PJU9255		87,49%		Sim
+PJUS255		80,19%		Não
+PJU925S		79,99%		Não
+PJU92S5		79,45%		Não
+PJUB255		77,9%		Não
+PJO9255		77,85%		Sim
+PJU9Z55		77,7%		Não
+PJ09255		77,31%		Não
+PJQ9255		73,43%		Sim
+PJUS25S		72,68%		Não
+PJUS2S5		72,15%		Não
+PJU92SS		71,95%		Não
+PJOS255		70,55%		Não
+PJUB25S		70,4%		Não
+PJUSZ55		70,4%		Não
+09:41:21 22/05/2018 
+Veículo detectado às 09:41:21 22/05/2018 
+Placa processada em 19,04 ms
+Placa		Confiança	BR
+PJU9255		88,02%		Sim
+PJUS255		80,91%		Não
+PJU92S5		80,82%		Não
+PJU925S		80,78%		Não
+PJUB255		80,39%		Não
+PJU9Z55		78,59%		Não
+PJO9255		78,58%		Sim
+PJ09255		78,12%		Não
+PJD9255		77,18%		Sim
+PJQ9255		75,37%		Sim
+PJUS2S5		73,71%		Não
+PJUS25S		73,67%		Não
+PJU92SS		73,58%		Não
+PJUB2S5		73,19%		Não
+PJUB25S		73,15%		Não
+09:41:22 22/05/2018 
+Veículo detectado às 09:41:21 22/05/2018 
+Placa processada em 21,41 ms
+Placa		Confiança	BR
+PJU9255		87,67%		Sim
+PJUS255		80,93%		Não
+PJU925S		80,29%		Não
+PJU92S5		80,24%		Não
+PJUB255		79,03%		Não
+PJO9255		78,14%		Sim
+PJUO255		77,69%		Não
+PJ09255		77,42%		Não
+PJD9255		76,94%		Sim
+PJQ9255		75,11%		Sim
+PJUS25S		73,54%		Não
+PJUS2S5		73,5%		Não
+PJU92SS		72,86%		Não
+PJUB25S		71,64%		Não
+PJUB2S5		71,6%		Não
+09:50:59 22/05/2018 
+09:52:56 22/05/2018 
+Veículo detectado às 09:50:59 22/05/2018 
+Placa processada em 43,96 ms
+Placa		Confiança	BR
+PJX8886		83,1%		Sim
+PJX8B86		80,56%		Não
+PJX8G86		77,22%		Não
+PJX8O86		76,98%		Não
+PJXB886		76,26%		Não
+PJX8S86		75,93%		Não
+PJXG886		75,88%		Não
+PJX888S		75,26%		Não
+PJXO886		75,24%		Não
+PJX88O6		74,95%		Não
+PJX8Q86		74,94%		Não
+PJX8E86		74,84%		Não
+PJX88B6		74,5%		Não
+PJX888E		74,04%		Não
+PJX888G		73,76%		Não
